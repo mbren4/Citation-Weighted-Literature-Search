@@ -37,17 +37,36 @@ Identified titles without abstracts utilize the it’s matched title to allow fo
 
 ## Sources & Acknowledgements 
 
-### Semantic Scholar API
-### OpenAlex API
-### Pyserini
-### arXiv
+### Semantic Scholar API: 
+Source of matched titles, abstracts and citation counts.
+> API Documentation: [https://www.semanticscholar.org/product/api]
+
+> Citation: Kinney, Rodney Michael et al. “The Semantic Scholar Open Data Platform.” ArXiv abs/2301.10140 (2023): n. pag.
+
+### OpenAlex API: 
+Source of  abstracts for papers where Semantic Scholar had none.
+> API Documentation: [https://help.openalex.org/api/]
+
+> Citation: Priem, J., Piwowar, H., & Orr, R. (2022). OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts. ArXiv. https://arxiv.org/abs/2205.01833
+
+### Pyserini: 
+Used to build Lucene index and compute BM25 relevance, Precision@K and NDCG@K scores.
+> Documentation: [https://github.com/castorini/pyserini]
+
+> Citation: Lin, Jimmy, et al. "Pyserini: A Python Toolkit for Reproducible Information Retrieval Research with Sparse and Dense Representations." Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval, Association for Computing Machinery, 2021, pp. 2356–62, https://doi.org/10.1145/3404835.3463238
+
+### arXiv: 
+Source of titles in test_papers.txt.
+> About arXiv: [https://info.arxiv.org/about/index.html]
+
+Thank you to arXiv for use of its open access interoperability!
 
 ### AI Acknowledgment
-This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning assistant. All design decisions, final code, relevance judgments, and evaluation results are my own, and I reviewed and tested all AI-suggested code before using it.
+This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning assistant. All design decisions,, relevance judgments, and evaluation results are my own, and I reviewed and tested all AI-suggested code before using it.
 
 Claude was used for:
 
-> Code generation -- drafting starter scripts that I then modified, including the arXiv sample-title collector, the Semantic Scholar title lookup, and the evaluation script which computes Precision@K and NDCG@K. Files containing AI-generated code are marked in their header comments.
+> Code generation -- drafting starter scripts that I then modified, including the arXiv sample-title collector, the Semantic Scholar title lookup and OpenAlex inverse_abstract formatting. Files containing AI-generated code are marked in their header comments.
   
 > Debugging and code review -- explaining error messages and reviewing my versions of scholar_search.py and the indexing/ranking script for bugs.
   
@@ -55,7 +74,7 @@ Claude was used for:
 
 The ranking functions (additive and multiplicative citation weighting), the pipeline that links data collection and ranking, the choice of test queries, and all relevance labels were written or produced by me.
 
-This acknowledgement was drafted by prompting Claude to outline how it's use over the course of this project's development, and then reviewed for accuracy. All requests for assistance were made within a single Claude "conversation", so the summary reflects the full account of AI use for this project. 
+This acknowledgment was drafted by prompting Claude to outline how it was used over the course of this project's development, and then reviewed for accuracy. All requests for assistance were made within a single Claude conversation, so the summary reflects the full account of AI use for this project. 
 
 ## Developer
 Molly Brennan
