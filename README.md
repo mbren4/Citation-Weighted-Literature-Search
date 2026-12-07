@@ -47,7 +47,7 @@ This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning a
 
 Claude was used for:
 
-> Code generation -- drafting starter scripts that I then modified, including [the arXiv sample-title collector, the Semantic Scholar title lookup, and the evaluation script which computes Precision@K and NDCG@K. Files containing AI-generated code are marked in their header comments.
+> Code generation -- drafting starter scripts that I then modified, including the arXiv sample-title collector, the Semantic Scholar title lookup, and the evaluation script which computes Precision@K and NDCG@K. Files containing AI-generated code are marked in their header comments.
   
 > Debugging and code review -- explaining error messages and reviewing my versions of scholar_search.py and the indexing/ranking script for bugs.
   
