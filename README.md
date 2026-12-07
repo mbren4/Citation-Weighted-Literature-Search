@@ -1,1 +1,61 @@
-# Literature-Citation-Weighted-Ranking
+# Citation-Weighted Literature Search 
+
+UIUC CS 410 Final Project: A literature recommendation system that ranks imputed papers based on query relevance and number citations. 
+
+Project Demonstration: 
+
+## Implementation
+
+1. Takes a txt.file list of literature titles and queries ScholarSearch(first) and OpenAI(second) to collect paper abstracts and citation counts and stores in paper.json file.
+Unidentified titles are dropped from the dataset
+Identified titles without citation counts are given the median of collected information
+Identified titles without abstracts utilize the it’s matched title to allow for relevance matching 
+
+2. Indexes documents utilizing abstracts with pyseriny.lucene package
+
+3. Ranks literature with three methods:
+
+> a. BM25
+
+> b. BM25 + alpha(normalized citation score)
+
+> c. BM25 * beta (normalized citation score) 
+
+4.  Creates results.json file with rankings, document titles and scores for all three methods.
+
+5.  Prints out the top 10 ranked files identified by the BM25* beta(normalized citation score) 
+
+## Setup
+
+## Quick Start
+
+## Evaluation
+
+## Limitations
+
+## Future Improvements
+
+## Sources & Acknowledgements 
+
+### Semantic Scholar API
+### OpenAlex API
+### Pyserini
+### arXiv
+
+### AI Acknowledgment
+This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning assistant. All design decisions, final code, relevance judgments, and evaluation results are my own, and I reviewed and tested all AI-suggested code before using it.
+
+Claude was used for:
+
+> Code generation -- drafting starter scripts that I then modified, including [the arXiv sample-title collector, the Semantic Scholar title lookup, and the evaluation script which computes Precision@K and NDCG@K. Files containing AI-generated code are marked in their header comments.
+  
+> Debugging and code review -- explaining error messages and reviewing my versions of scholar_search.py and the indexing/ranking script for bugs.
+  
+> Documentation -- feedback on the structure of this README.
+
+The ranking functions (additive and multiplicative citation weighting), the pipeline that links data collection and ranking, the choice of test queries, and all relevance labels were written or produced by me.
+
+This acknowledgement was drafted by prompting Claude to outline how it's use over the course of this project's development, and then reviewed for accuracy. All requests for assistance were made within a single Claude "conversation", so the summary reflects the full account of AI use for this project. 
+
+## Developer
+Molly Brennan
