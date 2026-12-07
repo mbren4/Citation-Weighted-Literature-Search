@@ -31,6 +31,15 @@ Identified titles without abstracts utilize the it’s matched title to allow fo
 
 ## Evaluation
 
+    python -m pyserini.eval.trec_eval -c -m ndcg_cut.10 -m P.10 firm.qrels firmaddb25.run
+Query: "AI analysis for private equity decisions"
+
+|    | P@10 | nDCG@10 |
+| :-- | :--: | --: |
+| BM25 | 0.6000 | 0.7821 | 
+| BM25_add | 0.6000 | 0.7879 |
+| BM25_mult | 0.6000 | 0.7879 |
+
 ## Limitations
 
 ## Future Improvements
@@ -61,7 +70,7 @@ Source of titles in test_papers.txt.
 
 Thank you to arXiv for use of its open access interoperability!
 
-### AI Acknowledgment
+### AI Acknowledgement
 This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning assistant. All design decisions,, relevance judgments, and evaluation results are my own, and I reviewed and tested all AI-suggested code before using it.
 
 Claude was used for:
