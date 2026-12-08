@@ -59,6 +59,24 @@ The project runs without keys, but Semantic Scholar requests then share a public
 At this point you should be all set! 
 
 ## Quick Start
+(see Project Demonstration)
+
+#### 1. Get `sample_titles.txt` from this repository
+Contains a list of (29) papers returned by arXiv when prompted for the topic of "Private Equity".
+
+#### 2. Run program
+    python main.py
+
+#### 3. Type relative title path in terminal when prompted
+    /path/sample_titles.txt
+
+#### 4. Type query in terminal when prompted
+    example: "AI analysis for private equity decisions"
+
+#### 5. Results 
+   - The top 10 papers ranked by `citation_mul_weight()` are printed in the terminal.
+   - Full results for all three methods are saved to `data/results.json`, and paper details to `data/papers.json`.
+
 
 ## Evaluation
 
@@ -102,11 +120,11 @@ Source of titles in test_papers.txt.
 Thank you to arXiv for use of its open access interoperability!
 
 ### AI Acknowledgement
-This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning assistant. All design decisions,, relevance judgments, and evaluation results are my own, and I reviewed and tested all AI-suggested code before using it.
+This project used Claude (Anthropic, Claude Opus 5.5) as a coding and learning assistant. All design decisions, relevance judgments, and evaluation results are my own, and I reviewed and tested all AI-suggested code before using it.
 
 Claude was used for:
 
-> Code generation -- drafting starter scripts that I then modified, including the arXiv sample-title collector, the Semantic Scholar title lookup and OpenAlex inverse_abstract formatting. Files containing AI-generated code are marked in their header comments.
+> Code generation -- drafting starter scripts that I then modified including the Semantic Scholar title lookup and OpenAlex inverse_abstract formatting. Files containing AI-generated code are marked in their header comments.
   
 > Debugging and code review -- explaining error messages and reviewing my versions of scholar_search.py and the indexing/ranking script for bugs.
   
