@@ -1,6 +1,6 @@
 # Citation-Weighted Literature Search 
 
-UIUC CS 410 Final Project: A literature recommendation system that ranks input papers,based on query relevance and redors them so that the most influential papers appear first using citation counts.
+UIUC CS 410 Final Project: A literature recommendation system that ranks input papers on query relevance and reorders them so that the most influential papers appear first using citation counts.
 
 Project Demonstration: https://mediaspace.illinois.edu/media/t/1_c3giyuk7
 
