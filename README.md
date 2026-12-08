@@ -6,24 +6,26 @@ Project Demonstration:
 
 ## Implementation
 
-1. Takes a txt.file list of literature titles and queries ScholarSearch(first) and OpenAI(second) to collect paper abstracts and citation counts and stores in paper.json file.
-Unidentified titles are dropped from the dataset
-Identified titles without citation counts are given the median of collected information
-Identified titles without abstracts utilize the it’s matched title to allow for relevance matching 
+1. Takes a .txt file of paper titles (one per line) and matches each title on Semantic Scholar to collect its abstract and citation count. If Semantic Scholar has no abstract, the abstracted is looked up on OpenAlex by DOI, then by title. Results are stored in data/papers.json.
+    - Unidentified titles are dropped from the dataset
+    - Identified titles without citation counts are given the median of collected information
+    - Identified titles without abstracts substitutes with it’s matched title to allow for relevance scoring 
 
-2. Indexes documents utilizing abstracts with pyseriny.lucene package
+2. Indexes each paper's abstract with pyserini.index.lucene; papers without an abstract are indexed by their matched titles.
 
 3. Ranks literature with three methods:
+    - BM25 
+    - BM25 * (1 + beta * citation_score) -- citation_mul_weight()
+    - (alpha * rel_score) + (1-alpha) * citation_score -- citation_rel_weight()
 
-> a. BM25
+            citation_score = log(doc_citation_count + 1) / log(max_citation_count + 1)
+            rel_score = (doc_BM25_score - min_BM25_score) / (max_BM25_score - min_BM25_score)
+       *min/max BM25 scores are computed over the papers retrieved for each query (up to the top 100 BM25 results).
 
-> b. BM25 + alpha(normalized citation score)
+4.  Saves the document IDs and scores for all three methods to data/results.json.
 
-> c. BM25 * beta (normalized citation score) 
-
-4.  Creates results.json file with rankings, document titles and scores for all three methods.
-
-5.  Prints out the top 10 ranked files identified by the BM25* beta(normalized citation score) 
+5.  Prints out the top 10 ranked papers from citation_mul_weight(), with each paper's rank, title, citation count and score.
+       - data/ files are rebuilt on every run, overwriting results from the previous run. Copy any outputs you want to keep before running again.
 
 ## Setup
 
