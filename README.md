@@ -58,6 +58,11 @@ The project runs without keys, but Semantic Scholar requests then share a public
 
 At this point you should be all set! 
 
+### 6. Run the code!
+The program needs two inputs: a `.txt` file of paper titles (one title per line, like `sample_titles.txt`)
+and a search query. To use your own papers, follow the steps in **Quick Start**, replacing
+`sample_titles.txt` with the path to your own list.
+
 ## Quick Start
 (see Project Demonstration)
 
