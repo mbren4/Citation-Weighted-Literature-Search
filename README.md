@@ -29,6 +29,35 @@ Project Demonstration:
 
 ## Setup
 
+### Requirements:
+- Python 3.12 or 3.11
+- Java 21 JDK (required by Pyserini)
+- Linux, macOS, or WSL on Windows
+
+### 1. Get the Project
+Download or clone this repository, including `project_files/` and `requirements.txt`.
+VS Code is recommended; on Windows, open the folder with the **WSL** extension.
+
+### 2. Open a terminal in the project folder
+
+### 3. Install Java 21
+    sudo apt install openjdk-21-jdk     # Ubuntu/ WSL
+    java --version                      # should report 21
+    
+### 4. Install the libraries
+    python -m pip install -r requirements.txt
+
+### 5. API keys (optional)
+The project runs without keys, but Semantic Scholar requests then share a public rate limit (slower, more retries), and OpenAlex allows only a very small number of keyless requests per day. To use your own free API keys, set them in the terminal before running. 
+
+    export S2_API_KEY="your-key"
+    export OPENALEX_KEY="your-key" 
+
+### 6. Check pyserini install
+    python -c "from pyserini.search.lucene import LuceneSearcher; print('ok')"
+
+At this point you should be all set! 
+
 ## Quick Start
 
 ## Evaluation
