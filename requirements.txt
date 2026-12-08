@@ -1,7 +1,7 @@
 # Search, indexing and BM25 ranking
 pyserini
 
-API requests
+# API requests
 requests
 
 # Numerical helpers 
