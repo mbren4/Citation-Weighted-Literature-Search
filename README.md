@@ -38,22 +38,20 @@ Project Demonstration:
 Download or clone this repository, including `project_files/` and `requirements.txt`.
 VS Code is recommended; on Windows, open the folder with the **WSL** extension.
 
-### 2. Open a terminal in the project folder
-
-### 3. Install Java 21
+### 2. Install Java 21
     sudo apt install openjdk-21-jdk     # Ubuntu/ WSL
     java --version                      # should report 21
     
-### 4. Install the libraries
+### 3. Install the libraries
     python -m pip install -r requirements.txt
 
-### 5. API keys (optional)
+### 4. API keys (optional)
 The project runs without keys, but Semantic Scholar requests then share a public rate limit (slower, more retries), and OpenAlex allows only a very small number of keyless requests per day. To use your own free API keys, set them in the terminal before running. 
 
     export S2_API_KEY="your-key"
     export OPENALEX_KEY="your-key" 
 
-### 6. Check pyserini install
+### 5. Check pyserini install
     python -c "from pyserini.search.lucene import LuceneSearcher; print('ok')"
 
 At this point you should be all set! 
@@ -64,16 +62,19 @@ At this point you should be all set!
 #### 1. Get `sample_titles.txt` from this repository
 Contains a list of (29) papers returned by arXiv when prompted for the topic of "Private Equity".
 
-#### 2. Run program
+#### 2. Open the project folder
+    cd project_files
+
+#### 3. Run program
     python main.py
 
-#### 3. Type relative title path in terminal when prompted
+#### 4. Type relative title path in terminal when prompted
     /path/sample_titles.txt
 
-#### 4. Type query in terminal when prompted
+#### 5. Type query in terminal when prompted
     example: "AI analysis for private equity decisions"
 
-#### 5. Results 
+#### 6. Results 
    - The top 10 papers ranked by `citation_mul_weight()` are printed in the terminal.
    - Full results for all three methods are saved to `data/results.json`, and paper details to `data/papers.json`.
 
