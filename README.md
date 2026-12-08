@@ -68,7 +68,7 @@ Contains a list of (29) papers returned by arXiv when prompted for the topic of 
 #### 3. Run program
     python main.py
 
-#### 4. Type relative title path in terminal when prompted
+#### 4. Enter path to `sample_titles.txt` when prompted
     /path/sample_titles.txt
 
 #### 5. Type query in terminal when prompted
