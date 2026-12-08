@@ -1,0 +1,29 @@
+DeepFinance: Can AI Diligence a $100MM Deal?
+Delegated Monitoring in Public-Private Sector Credit Programs: Underinvestment, Overinvestment, and the Design of Subsidized Lending
+Aethel: A Reproducible Graph-Retrieval Framework for Multi-Hop Financial Diligence
+Private Credit Markets Theory, Evidence, and Emerging Frontiers
+FinSheet-Bench: From Simple Lookups to Complex Reasoning, Where LLMs Break on Financial Spreadsheets
+The AI Transformation Gap Index (AITG): An Empirical Framework for Measuring AI Transformation Opportunity, Disruption Risk, and Value Creation at the Industry and Firm Level
+Three Tiers and Thresholds: Incentives in Private Market Investing
+Building Trust in Illiquid Markets: an AI-Powered Replication of Private Equity Funds
+PEARL: Private Equity Accessibility Reimagined with Liquidity
+Does Private Equity Hurt or Improve Healthcare Value? New Evidence and Mechanisms
+The Case against Scale: Empirical Evidence of Underperformance in Large Secondary Funds
+Finance Agent Benchmark: Benchmarking LLMs on Real-world Financial Research Tasks
+FinanceQA: A Benchmark for Evaluating Financial Analysis Capabilities of Large Language Models
+Predicting public market behavior from private equity deals
+Measuring the performance of investments in information security startups: An empirical analysis by cybersecurity sectors using Crunchbase data
+Valuing Post-Revenue Biopharmaceutical Assets with Pfizer's Current Portfolio as a Case Study
+Beyond Gut Feel: Using Time Series Transformers to Find Investment Gems
+Named entity recognition using GPT for identifying comparable companies
+A Scalable and Adaptive System to Infer the Industry Sectors of Companies: Prompt + Model Tuning of Generative Language Models
+TechRank
+A Data-Driven Framework for Identifying Investment Opportunities in Private Equity
+Study of The Relationship Between Public and Private Venture Capitalists in France: A Qualitative Approach
+Supervised Neural Networks for Illiquid Alternative Asset Cash Flow Forecasting
+Survival and Neural Models for Private Equity Exit Prediction
+A Classifiers Voting Model for Exit Prediction of Privately Held Companies
+Michael Milken: The Junk Dealer
+For Whom the Bell (Curve) Tolls: A to F, Trade Your Grade Based on the Net Present Value of Friendships with Financial Incentives
+Solving the Equity Risk Premium Puzzle and Inching Towards a Theory of Everything
+Structure and causality relations in a global network of financial companies
