@@ -13,8 +13,10 @@ import sys
 URL = "https://api.semanticscholar.org/graph/v1/paper/search/match"
 FIELDS = "title,year,citationCount,influentialCitationCount,abstract,tldr,externalIds"
 KEY = os.environ.get("S2_API_KEY")
-HEADERS = {"x-api-key": KEY} if KEY else {} # PUBLIC KEY...limited capacity
+HEADERS = {"x-api-key": KEY} if KEY else {} # ...limited capacity
 
+OPENALEX_KEY = os.environ.get("OPENALEX_KEY")
+OA_PARAMS = {"api_key": OPENALEX_KEY} if OPENALEX_KEY else {} # ...limited capacity
 
 def find(title):
     for i in range(10):
@@ -37,7 +39,7 @@ def find(title):
     
 # COVERING ABSTRACT GAPS
 def openalex_abstract_d(doi):
-    r = requests.get(f"https://api.openalex.org/works/doi:{doi}", timeout=30)
+    r = requests.get(f"https://api.openalex.org/works/doi:{doi}", params=OA_PARAMS, timeout=30)
     if r.status_code != 200:
         return None
     inv = r.json().get("abstract_inverted_index")
@@ -50,7 +52,7 @@ def openalex_abstract_d(doi):
 def openalex_abstract_t(title):
     r = requests.get(f"https://api.openalex.org/works", 
                      params={"filter": f'title.search:{title.replace(",", " ")}',
-                             "per_page": 1}, timeout=30)
+                             "per_page": 1, **OA_PARAMS}, timeout=30)
     if r.status_code != 200:
         return None
     results = r.json().get("results", [])
