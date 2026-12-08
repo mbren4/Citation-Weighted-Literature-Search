@@ -21,6 +21,7 @@ Project Demonstration: https://mediaspace.illinois.edu/media/t/1_c3giyuk7
             citation_score = log(doc_citation_count + 1) / log(max_citation_count + 1)
             rel_score = (doc_BM25_score - min_BM25_score) / (max_BM25_score - min_BM25_score)
        *min/max BM25 scores are computed over the papers retrieved for each query (up to the top 100 BM25 results).
+      
        *Sets alpha = beta = 0.7
 
 4.  Saves the document IDs and scores for all three methods to data/results.json.
