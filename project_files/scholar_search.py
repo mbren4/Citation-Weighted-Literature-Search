@@ -110,7 +110,7 @@ def main():
                         abstract = openalex_abstract_d(doi)  
                 if not abstract:
                     print("openAlex attempt t")
-                    abstract = openalex_abstract_t(p.get("title")) # openAlet title matched abstract
+                    abstract = openalex_abstract_t(p.get("title")) # openAlex title matched abstract
                 if not abstract: 
                     abstract = p.get("title")  # in the case no abstract can be found, use title instead
 
@@ -127,7 +127,7 @@ def main():
             time.sleep(1.1)
 
 
-    # inserts median citation for papers without citation count (NULL)
+    # inserts median citation for papers without citation count (if NULL)
     cit_med = median(citationslist)
 
     if citationslist:
