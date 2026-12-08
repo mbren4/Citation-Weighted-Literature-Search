@@ -1,1 +1,8 @@
+# Search, indexing and BM25 ranking
+pyserini
 
+API requests
+requests
+
+# Numerical helpers 
+numpy
